@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trang quản trị</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h1>⚙️ Quản trị</h1>
+      <button id="logout">Đăng xuất</button>
+    </nav>
+    <div class="container">
+      <h2>Thêm sản phẩm</h2>
+      <form id="addProductForm" class="form-inline">
+        <input type="text" id="name" placeholder="Tên sản phẩm" required />
+        <input type="text" id="price" placeholder="Giá" required />
+        <input type="text" id="desc" placeholder="Mô tả" required />
+        <button type="submit">Thêm sản phẩm</button>
+      </form>
+
+      <h2>Danh sách sản phẩm</h2>
+      <div id="productList" class="card-container"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

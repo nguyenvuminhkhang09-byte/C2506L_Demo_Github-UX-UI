@@ -1,0 +1,121 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f2f5fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== THANH NAV ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2b67f6;
+  color: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+nav h1 {
+  margin: 0;
+}
+nav button {
+  background: #fff;
+  border: none;
+  color: #2b67f6;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+nav button:hover {
+  background: #e2e8ff;
+}
+
+/* ===== KHUNG CHÍNH ===== */
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== FORM ĐĂNG NHẬP ===== */
+.login-bg {
+  background: linear-gradient(120deg, #2b67f6, #42a5f5);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  width: 300px;
+  text-align: center;
+}
+.login-box h2 {
+  color: #2b67f6;
+  margin-bottom: 20px;
+}
+input,
+button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+button {
+  background: #2b67f6;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #1e4fc3;
+}
+#error {
+  color: red;
+  font-size: 13px;
+}
+
+/* ===== CARD SẢN PHẨM ===== */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+.card {
+  background: #f9fbff;
+  border: 1px solid #d0d8ff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.card h3 {
+  margin: 0;
+  color: #2b67f6;
+}
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+.card button {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+.card button:hover {
+  background: #e63946;
+}
